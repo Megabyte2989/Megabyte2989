@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0E1E,55:800020,100:4A0E1E&height=190&section=header&text=Mayar%20Youness&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20Full-Stack%20Developer&descAlignY=56&descSize=17" alt="Mayar Youness" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A0E1E,55:800020,100:4A0E1E&height=190&section=header&text=Mayar%20Youness&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20Full-Stack%20Developer&descAlignY=56&descSize=17" alt="Mayar Youness" />
 
 <a href="https://mayar-youness-portfolio.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=800020&center=true&vCenter=true&width=620&lines=I+start+with+the+business+problem%2C+then+build+the+system;Dashboards%2C+internal+tools%2C+and+web+platforms;SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+React+%C2%B7+Node" alt="What I do" />
@@ -73,4 +73,4 @@ I work from the process behind the numbers, then build the thing that makes it v
 <a href="https://www.linkedin.com/in/mayaryouness/"><img src="https://img.shields.io/badge/LinkedIn-4A0E1E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mayaryouness.da@gmail.com"><img src="https://img.shields.io/badge/Email-4A0E1E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0E1E,55:800020,100:4A0E1E&height=110&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A0E1E,55:800020,100:4A0E1E&height=110&section=footer" alt="" />
