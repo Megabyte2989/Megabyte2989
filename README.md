@@ -73,4 +73,4 @@ I work from the process behind the numbers, then build the thing that makes it v
 <a href="https://www.linkedin.com/in/mayaryouness/"><img src="https://img.shields.io/badge/LinkedIn-4A0E1E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mayaryouness.da@gmail.com"><img src="https://img.shields.io/badge/Email-4A0E1E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A0E1E,55:800020,100:4A0E1E&height=110&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A0E1E,55:800020,100:4A0E1E&height=60&section=footer" alt="" />
